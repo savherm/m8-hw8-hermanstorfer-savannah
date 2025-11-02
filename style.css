@@ -129,5 +129,71 @@ footer {
   text-align: center;
   text-transform: uppercase;
   padding: 24px 0;
-  color: var(--off-white);
+  color: var(--off-white);  
 }
+
+/* ========== Mobile fixes (<=500px) – Savannah Hermanstorfer ========== */
+@media screen and (max-width: 500px) {
+
+  /* 1. Header links: stack + center to match mock */
+  header nav,
+  .header-nav,
+  .site-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    align-items: center;
+  }
+
+  header nav a,
+  .header-nav a,
+  .site-nav a {
+    display: block;
+    text-align: center;
+    padding: 0.4rem 0;
+  }
+
+  /* 2. Article/text: add padding so it isn’t smashed against edges */
+  article,
+  .article,
+  .main-article {
+    padding: .75rem .75rem;
+  }
+
+  /* 3. Hero text: make headline smaller on phones */
+  .hero h1,
+  .hero-title,
+  .banner-title {
+    font-size: 1.8rem;
+    line-height: 1.1;
+  }
+
+  .hero p,
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  /* 4. Center image inside article */
+  article img,
+  .article img,
+  .content img,
+  .article-image {
+    display: block;
+    margin: 1rem auto;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* 5. Reduce bottom spacing on sections */
+  section,
+  .section,
+  .content-section {
+    margin-bottom: 1.5rem;
+  }
+
+  /* if main/content has huge bottom margin on mobile, trim it */
+  main {
+    margin-bottom: 1rem;
+  }
+}
+
