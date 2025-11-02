@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Assignment 8: Create a Mobile-Responsive Website
 
 (**NOTE:** View a rendered version of this file in VS Code with `ctrl-shift-v` or `cmd-shift-v`)
@@ -52,3 +53,6 @@ Your site should be deployed to `<your github username>.github.io/<your reposito
 ## Submission
 
 Please submit both a link to your repository and a link to the live site. Also please include any comments on stumbling blocks or difficulties encountered while completing the assignment.
+=======
+# m8-hw8-hermanstorfer-savannah
+>>>>>>> 601b03c9950e8e270dc9e6c2e7cbefa59b4a2039
